@@ -1,0 +1,95 @@
+{
+  "generated_at": "2026-11-29T14:59:20.488454",
+  "period": "weekly",
+  "paper_count": 4,
+  "papers": [
+    {
+      "title": "Economic Benefits of Cross-Border Electricity Trade and Domestic Electricity Production in Switzerland",
+      "authors": [
+        "Benjamin Lietti",
+        "Ambra Van Liedekerke",
+        "Marino Bucher",
+        "Michael Beer",
+        "Nicolas Eschenbaum",
+        "Reto Foellmi",
+        "Blazhe Gjorgiev",
+        "Fabian Gottschlich",
+        "Giovanni Sansavini",
+        "Christian Sch\u00fctz",
+        "Urs Trinkner"
+      ],
+      "abstract": "This paper assesses the economic benefits of cross-border electricity trade in the context of rising energy prices and geopolitical uncertainty. Switzerland provides a particularly compelling case because of its geographical location and limited integration into the EU electricity market. We first use the Nexus-e framework to simulate the generation capacity and transmission grid expansion required under autarky and free-trade scenarios. Based on these capacity configurations, a fundamental power market model simulates wholesale market outcomes under projected demand and generation conditions for 2040. By jointly accounting for consumer and producer surplus, as well as investments in generation capacity and grid infrastructure, we provide a comprehensive assessment of the welfare effects of cross-border electricity trade, leading to an estimated EUR 1.5 billion gain. More specifically, open access to cross-border electricity trade implies a EUR 1.8 billion transfer from largely publicly owned producers to consumers. Finally, we provide an illustrative, non-causal mapping of broader macroeconomic effects. Under a price-convergence assumption, the implied demand adjustment corresponds to a GDP-equivalent effect of approximately EUR 7 billion.",
+      "url": "https://arxiv.org/abs/2611.13866v1",
+      "pdf_url": "https://arxiv.org/pdf/2611.13866v1",
+      "source": "arxiv",
+      "source_id": "2611.13866v1",
+      "published_date": "2026-11-10",
+      "categories": [
+        "econ.GN"
+      ],
+      "relevance_score": 13.333333333333334,
+      "summary": "This paper assesses the economic benefits of cross-border electricity trade in the context of rising energy prices and geopolitical uncertainty. Switzerland provides a particularly compelling case because of its geographical location and limited integration into the EU electricity market."
+    },
+    {
+      "title": "Optimal power expansion planning under uncertainty in sub-Saharan Africa: A stochastic dual dynamic programming approach",
+      "authors": [
+        "Arega Getaneh Abate",
+        "Xiao-Bing Zhang",
+        "Xiufeng Liu",
+        "Ruyu Liu",
+        "Per Sieverts Nielsen"
+      ],
+      "abstract": "Universal electricity access and decarbonization are interlinked challenges for sub-Saharan Africa. Generation expansion planning methods used in the region rarely represent sequential and irreversible investment under demand and hydrological uncertainty. This paper develops a multistage stochastic generation expansion model solved with stochastic dual dynamic programming (SDDP) to address the problem. The model represents demand and country-specific Markov hydrological uncertainty, accounts for technology-specific construction lead times, and endogenous reliability. The model is applied to the Ethiopia and Zimbabwe power systems over 2025--2050. The results show that for Ethiopia, the least-cost pathway is hydropower, with wind and solar sources providing increasing diversification. The model reduces cumulative expected unserved energy by about 78 TWh relative to a lower-cost deterministic expected value investment plan. For Zimbabwe, the least-cost pathway expands solar, hydropower, and gas while retaining residual coal as inherited coal capacity retires. Additionally, carbon pricing reduces emissions and increases resource costs by about 3\\% to 5\\%, creating a gradual cost-emissions trade-off. Combining a carbon tax policy with concessional solar financing renders the lowest average annual emissions while keeping resource costs below the baseline, which solves the model without emission constraint. At approximately matched expected emissions, emission caps have higher net resource costs than the corresponding carbon tax scenarios. The overall results imply that adaptive investment model can reduce power shortage exposure, while carbon policy design and lower clean investment costs shape the cost of decarbonization in developing power systems.",
+      "url": "https://arxiv.org/abs/2611.11490v1",
+      "pdf_url": "https://arxiv.org/pdf/2611.11490v1",
+      "source": "arxiv",
+      "source_id": "2611.11490v1",
+      "published_date": "2026-11-08",
+      "categories": [
+        "econ.GN"
+      ],
+      "relevance_score": 13.333333333333334,
+      "summary": "Universal electricity access and decarbonization are interlinked challenges for sub-Saharan Africa. Generation expansion planning methods used in the region rarely represent sequential and irreversible investment under demand and hydrological uncertainty."
+    },
+    {
+      "title": "Mechanism Design and Active Systems Theory: 60 Years of Parallel Development",
+      "authors": [
+        "Dmitry A. Novikov"
+      ],
+      "abstract": "The survey compares two research traditions within the mathematical theory of designing the rules of interaction (mechanisms) for purposeful participants: mechanism design, together with contract theory and implementation theory, and the theory of active systems created by V.N. Burkov and developed into the theory of control in organizations (TCO) by D.A. Novikov's school; the main results of Yu.B. Germeier's school and of the domestic schools adjacent to active systems theory (AST) are covered as well. The problem statements and principal results of 2006-2026 are presented: for mechanism design (MD) - robust and dynamic mechanism design, multidimensional screening, information design, simplicity of mechanisms and credibility of the designer, market design, algorithmic and learning-based design, mechanisms for AI agents, and robust, relational, dynamic and algorithmic contracts; for AST and TCO - a general typology of control, strategy-proof and incentive-compatible planning mechanisms, decomposition of the agents' game, systems with distributed control and coalitional interaction, reflexive games and informational control, control of staff and structure, dynamic active systems, and project management. A correspondence between the classical results is established (the fair play principle and the revelation principle, the serial resource allocation mechanism and the uniform rule, active expertise mechanisms and generalized median schemes, quasi-compensatory incentive schemes and contracts under observable actions), and priorities are delineated by uniform rules; the areas where the two traditions diverge are identified, as are the dimensions of the problem (staff, structure, institutions, awareness, agents' beliefs) covered only by TCO.",
+      "url": "https://arxiv.org/abs/2611.21803v1",
+      "pdf_url": "https://arxiv.org/pdf/2611.21803v1",
+      "source": "arxiv",
+      "source_id": "2611.21803v1",
+      "published_date": "2026-11-16",
+      "categories": [
+        "eess.SY",
+        "cs.GT"
+      ],
+      "relevance_score": 13.333333333333334,
+      "summary": "The survey compares two research traditions within the mathematical theory of designing the rules of interaction (mechanisms) for purposeful participants: mechanism design, together with contract theory and implementation theory, and the theory of active systems created by V.N. Burkov and develop...."
+    },
+    {
+      "title": "Welfare-Enhancing Mechanism Design for Agent Ecosystems",
+      "authors": [
+        "Zitian Guo",
+        "Chen Xu",
+        "Beibei Li",
+        "Chenyan Xiong"
+      ],
+      "abstract": "The emerging Agentic Web forms a multi-agent ecosystem: a decentralized service market where the user agent selects which content agents to query from their submitted profiles, before seeing any documents. Profiles therefore become a new target of optimization. Existing Generative Engine Optimization studies how a single supplier rewrites documents the engine can already retrieve, to improve their citation. In the Agentic Web, multiple content agents optimize profiles to compete for limited opportunities to deliver documents. To study this repeated interaction, we build WildRegistry, a simulation framework and benchmark based on a real agentic-search request stream, and model it as a dynamic game under private monitoring. Long-horizon experiments show that this competition lowers website-selection quality and settles at a harmful stable point, which our empirical criterion identifies as an approximate rewriting equilibrium. We therefore design a welfare-enhancing mechanism, DEC (Delivery-Evidence Credit), a platform-side policy that uses recorded delivery outcomes to reallocate later opportunities and reduce information asymmetry. DEC improves this endpoint, raising website-selection quality while preserving most of providers' exposure gains, for a Welfare Gain of +2.01 points and a healthier long-horizon outcome. More broadly, our findings highlight the importance of mechanism design in agent ecosystems: turning recorded delivery outcomes into evidence that endogenously shapes later user-agent selection and content-agent adaptation can steer long-horizon adaptation toward delivered capabilities.",
+      "url": "https://arxiv.org/abs/2611.33627v1",
+      "pdf_url": "https://arxiv.org/pdf/2611.33627v1",
+      "source": "arxiv",
+      "source_id": "2611.33627v1",
+      "published_date": "2026-11-25",
+      "categories": [
+        "cs.MA",
+        "cs.GT",
+        "cs.IR"
+      ],
+      "relevance_score": 11.11111111111111,
+      "summary": "The emerging Agentic Web forms a multi-agent ecosystem: a decentralized service market where the user agent selects which content agents to query from their submitted profiles, before seeing any documents. Profiles therefore become a new target of optimization."
+    }
+  ]
+}

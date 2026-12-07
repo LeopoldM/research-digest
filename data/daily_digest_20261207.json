@@ -1,0 +1,283 @@
+{
+  "generated_at": "2026-12-07T14:58:07.679872",
+  "period": "daily",
+  "paper_count": 14,
+  "papers": [
+    {
+      "title": "Resource Adequacy with Renewables and Storage -- Part IV: Storage Fleets, Coupled Reservoirs, and Fuel Security",
+      "authors": [
+        "Philip Q. Hanser"
+      ],
+      "abstract": "This paper extends the single-reservoir analysis of Parts I to III of this study to storage fleets and coupled reservoirs. Those Parts decompose expected energy not served exactly into a power-limited term and an energy-limited boundary term, and price storage power and storage energy separately. The joint state of charge of a storage fleet is a reflected process in a box, the product of the units' ranges, with one boundary term for each unit's empty face. On 76 years of Spanish weather, a fleet behaves as a single reservoir with its total power and energy only when dispatch levels the units' remaining hours and the fleet's sustained-power envelope matches that of the single reservoir. Single-reservoir prices overstate the class ratings of added units by 21% to 77%. Reservoirs coupled across years or through the weather need more energy than single-reservoir conventions assume. In a low-thermal system with hydrogen-like storage, the convention of starting each year full understates the energy needed by 27%. In New England with electrified heating, a fuel inventory drained by the same cold spells as the battery multiplies the added firm capacity needed by up to 10, and roughly doubles the inventory needed to remove the shortfall, compared with a fuel limit independent of the weather.",
+      "url": "https://arxiv.org/abs/2612.01859v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.01859v1",
+      "source": "arxiv",
+      "source_id": "2612.01859v1",
+      "published_date": "2026-12-01",
+      "categories": [
+        "eess.SY",
+        "econ.GN"
+      ],
+      "relevance_score": 6.666666666666667,
+      "summary": "This paper extends the single-reservoir analysis of Parts I to III of this study to storage fleets and coupled reservoirs. Those Parts decompose expected energy not served exactly into a power-limited term and an energy-limited boundary term, and price storage power and storage energy separately."
+    },
+    {
+      "title": "Resource Adequacy with Renewables and Storage -- Part III: Long Renewable Droughts and a Two-Part Capacity Credit for Storage",
+      "authors": [
+        "Philip Q. Hanser"
+      ],
+      "abstract": "This paper extends the Spanish record used in Part II of this study from 4 years to the 76 years from 1950 to 2025. Parts I and II show that, with storage, expected energy not served splits exactly into a power-limited term, which the classical capacity-outage convolution computes, and an energy-limited boundary term, which it cannot compute. The boundary term equals the sum of the amounts by which drawdown episodes exceed the energy rating. On the long record, the term persists up to about 40 hours of storage, against 12 hours on the 4-year record, because multi-day droughts form a slow phase with a slightly heavy tail. Simulation stratified by weather drawdown reduces the simulated years needed by a factor of 3 to 40. The decomposition also gives separate marginal values for storage power and storage energy. In a system held to 0.1 day per year, energy carries the value of short-duration storage, and power the value of long-duration storage. A credit matched on a count of days shifts value from energy to power. Round-trip losses lower the power credit but not the energy credit. The split between the two credits follows the season of the remaining risk, which electrified heating moves to winter in New England.",
+      "url": "https://arxiv.org/abs/2612.01840v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.01840v1",
+      "source": "arxiv",
+      "source_id": "2612.01840v1",
+      "published_date": "2026-12-01",
+      "categories": [
+        "eess.SY",
+        "econ.GN"
+      ],
+      "relevance_score": 6.666666666666667,
+      "summary": "This paper extends the Spanish record used in Part II of this study from 4 years to the 76 years from 1950 to 2025. Parts I and II show that, with storage, expected energy not served splits exactly into a power-limited term, which the classical capacity-outage convolution computes, and an energy-...."
+    },
+    {
+      "title": "Resource Adequacy with Renewables and Storage -- Part II: Numerical Validation and the Capacity Accreditation Gap",
+      "authors": [
+        "Philip Q. Hanser"
+      ],
+      "abstract": "This paper tests the decomposition set out in Part I of this study on 4 years of hourly Spanish system data and derives its consequence for capacity accreditation. Under high renewable penetration and energy-limited storage, expected energy not served and loss-of-load hours for a single reservoir split exactly into two terms: a power-limited term, which the classical capacity-outage convolution computes, and an energy-limited term, the expected cumulative energy that the empty reservoir fails to deliver. A discrete-time solver for the reflected process reproduces the closed-form benchmark of Part I and computes the split on the recorded data. With a 4-hour reservoir, the energy-limited term accounts for 98% of expected energy not served, and it vanishes only when the reservoir holds enough energy to cover the cumulative drawdown of the multi-day droughts. Effective load-carrying capability holds fixed a count of days. That count registers how often the energy-limited term produces a shortfall but not how deep the shortfall runs, so a credit matched on it misstates the unserved energy the term carries. On these data, a 4-hour battery meets the one-day-in-ten-years standard while carrying nearly 10 times the unserved energy that its accredited model reports. The error follows the energy-limited term's share of expected energy not served and vanishes with it.",
+      "url": "https://arxiv.org/abs/2611.41255v2",
+      "pdf_url": "https://arxiv.org/pdf/2611.41255v2",
+      "source": "arxiv",
+      "source_id": "2611.41255v2",
+      "published_date": "2026-11-30",
+      "categories": [
+        "eess.SY",
+        "econ.GN"
+      ],
+      "relevance_score": 6.666666666666667,
+      "summary": "This paper tests the decomposition set out in Part I of this study on 4 years of hourly Spanish system data and derives its consequence for capacity accreditation. Under high renewable penetration and energy-limited storage, expected energy not served and loss-of-load hours for a single reservoir...."
+    },
+    {
+      "title": "Greenhouse-gas emissions and the social cost of AI queries",
+      "authors": [
+        "Marc N. Conte",
+        "Djallel Bouneffouf",
+        "Daniel T. Kaffine",
+        "Boyang Yu"
+      ],
+      "abstract": "The rapid growth in AI usage has spurred concerns regarding the environmental impacts of electricity consumed by AI systems. Here, we develop an integrated framework that combines experimental and theoretical estimates of per inference query electricity use with causal estimates of US regional marginal emissions rates to quantify emissions per query. We find that carbon emissions per query vary substantially across time, location, and type of model (local versus cloud). A smaller model operating in a relatively emissions-intensive electricity grid can produce greater carbon emissions than a larger model operating in a cleaner grid. We quantify the potential emission savings from altering the model used to answer the query and the time and location of the response, finding the potential to reduce emissions by roughly 85% for identical queries within both open and closed models. We also analyze the underlying mechanisms behind the variation in emissions, connecting the milliwatt-hour AI scale of queries to the megawatt-hour scale of the electricity grid and emissions. Ultimately, AI query emissions depend on the combination of the electricity required to serve a query and the marginal carbon emissions associated with supplying that electricity. We estimate climate damages per billion queries (a plausible estimate of 2026 daily usage in the U.S.) ranging from $1,000-$29,000 (2020 US dollars) for local models and $62,000-$649,000 (2020 US dollars) for cloud models. Extrapolating our emissions-intensity results to an assumed level of 1 quadrillion annual queries globally would project AI model inference emissions to be roughly equivalent to 10% of 2025 annual global emissions. These results emphasize the potential scale of reductions in climate harms via routing and scheduling of AI workloads and provide a quantitative basis for carbon pricing and policy.",
+      "url": "https://arxiv.org/abs/2611.40350v1",
+      "pdf_url": "https://arxiv.org/pdf/2611.40350v1",
+      "source": "arxiv",
+      "source_id": "2611.40350v1",
+      "published_date": "2026-11-30",
+      "categories": [
+        "cs.AI",
+        "econ.GN"
+      ],
+      "relevance_score": 6.666666666666667,
+      "summary": "The rapid growth in AI usage has spurred concerns regarding the environmental impacts of electricity consumed by AI systems. Here, we develop an integrated framework that combines experimental and theoretical estimates of per inference query electricity use with causal estimates of US regional ma...."
+    },
+    {
+      "title": "Resource Adequacy with Renewables and Storage -- Part I: An Exact Decomposition of Loss-of-Load Hours and Expected Energy Not Served",
+      "authors": [
+        "Philip Q. Hanser"
+      ],
+      "abstract": "Classical resource-adequacy assessment convolves a capacity-outage probability table with a load distribution. The calculation rests on two independence assumptions: among thermal forced outages, and between aggregate available capacity and demand. High renewable penetration breaks the second, because weather drives capacity and demand together, most strongly in the joint tail and differently by season. The error lies in the distribution to which the convolution is applied, not in the convolution, which remains an exact step of the correct calculation in three settings. First, netting renewable output from load reduces the problem to one dimension without loss. Second, conditional on weather factors, the convolution holds exactly inside an integral over those factors. Third, with storage, expected energy not served and loss-of-load hours for a single reservoir split exactly into two terms. The power-limited term is the classical convolution with the load axis shifted by the storage power rating. The energy-limited term is the expected cumulative energy the reservoir fails to deliver while empty, the Skorokhod regulator at its empty boundary. Added power at a fixed energy rating lowers the power-limited term but can raise the energy-limited term by nearly as much, because the reservoir empties sooner. Only added energy lowers the energy-limited term, and only where surplus energy refills the reservoir between renewable droughts. The term vanishes when the energy rating covers the largest cumulative drawdown of the droughts. A closed-form two-regime solution provides a verification benchmark. Part II demonstrates the decomposition on system data and derives its consequence for capacity accreditation.",
+      "url": "https://arxiv.org/abs/2611.41248v2",
+      "pdf_url": "https://arxiv.org/pdf/2611.41248v2",
+      "source": "arxiv",
+      "source_id": "2611.41248v2",
+      "published_date": "2026-11-30",
+      "categories": [
+        "eess.SY",
+        "econ.GN"
+      ],
+      "relevance_score": 6.666666666666667,
+      "summary": "Classical resource-adequacy assessment convolves a capacity-outage probability table with a load distribution. The calculation rests on two independence assumptions: among thermal forced outages, and between aggregate available capacity and demand."
+    },
+    {
+      "title": "Disentangling the Impact of Contracts for Difference on Sequential Electricity Markets: An Iberian Case Study",
+      "authors": [
+        "Silke Johanndeiter",
+        "Ricardo Faia",
+        "Fernando Lezama",
+        "Zita Vale"
+      ],
+      "abstract": "Two-way Contracts for Difference (CfDs) are now the mandatory design for governmental renewable support schemes in the European Union. They specify payments based on the difference between a strike and a reference price. While they mitigate market risks, production-based CfDs are known to distort short-term markets. We quantify these distortions for CfD designs that vary in strike and reference price in a sequential electricity market. We theoretically derive optimal day-ahead and intraday bidding strategies for CfD-supported wind generators. To disentangle the effects of day-ahead and intraday strategies on aggregate market outcomes, we implement them in a sequential market simulator calibrated to historical bids from the Iberian electricity market. Across all considered CfD designs, we find that wind curtailment is driven primarily by day-ahead market incentives, whereas prices change in up to 45% of hours in both the intraday and day-ahead markets. Although CfDs systematically alter wind offer and bid prices in intraday markets, price changes mainly result from horizontal shifts of intraday supply and demand curves caused by preceding distortions of day-ahead market sales. Compared to a baseline without a production-based CfD, these shifts raise the frequency of negative intraday prices, while increasing intraday prices by up to 93 Euro/MWh in other hours. Balancing providers are particularly sensitive to these intraday price changes. Changing the reference price period redistributes rather than eliminates operational distortions across sequential markets. Where preserving short-term market signals is a policy objective, the findings support settlement structures that decouple CfD payments from realised generation.",
+      "url": "https://arxiv.org/abs/2611.37691v1",
+      "pdf_url": "https://arxiv.org/pdf/2611.37691v1",
+      "source": "arxiv",
+      "source_id": "2611.37691v1",
+      "published_date": "2026-11-27",
+      "categories": [
+        "econ.GN"
+      ],
+      "relevance_score": 6.666666666666667,
+      "summary": "Two-way Contracts for Difference (CfDs) are now the mandatory design for governmental renewable support schemes in the European Union. They specify payments based on the difference between a strike and a reference price."
+    },
+    {
+      "title": "Data-center growth impacts household electricity costs more through wholesale prices than through grid reinforcement",
+      "authors": [
+        "Lingdong Zhou",
+        "Wenjia Xia",
+        "Jiyu Wang",
+        "Fei Ding",
+        "Xiangqi Zhu"
+      ],
+      "abstract": "Rapid data-center expansion is raising concerns about electricity affordability, yet how the costs of serving these large new loads reach residential customers remains poorly understood. Here, we quantify the potential impact of 371 announced Texas data-center projects, totaling 38.9 GW by 2030, on residential electricity costs by linking power system expansion, wholesale electricity markets, transmission reinforcement, and retail cost allocation. We find that accommodating this demand increases modeled residential electricity costs in one representative case by 1.64 cents/kWh, with 68% arising from higher wholesale electricity prices and 32% from regulated transmission charges. Allowing new gas generation near data centers reduces the 2023 residential cost increase to 0.92 cents/kWh, whereas excluding data centers from the transmission cost-sharing base raises it to 1.87 cents/kWh. These findings reveal that the residential cost burden of data-center growth is driven primarily by wholesale electricity price increases, rather than direct transmission investment costs, and depends critically on generation siting, infrastructure planning, and cost allocation.",
+      "url": "https://arxiv.org/abs/2611.16095v1",
+      "pdf_url": "https://arxiv.org/pdf/2611.16095v1",
+      "source": "arxiv",
+      "source_id": "2611.16095v1",
+      "published_date": "2026-11-11",
+      "categories": [
+        "eess.SY",
+        "econ.GN"
+      ],
+      "relevance_score": 6.666666666666667,
+      "summary": "Rapid data-center expansion is raising concerns about electricity affordability, yet how the costs of serving these large new loads reach residential customers remains poorly understood. Here, we quantify the potential impact of 371 announced Texas data-center projects, totaling 38.9 GW by 2030, ...."
+    },
+    {
+      "title": "Beyond IDV: Mechanism Design for Matchdependent Valuations",
+      "authors": [
+        "Gagan Aggarwal",
+        "Aviad Rubinstein"
+      ],
+      "abstract": "Standard models of interdependent values assume that an agent's valuation depends on the private signals of all other agents globally. However, in many modern bilateral markets, interdependence is inherently local: an agent's value depends specifically on the hidden signal of the partner they are allocated with. This paper introduces a new model called Matchdependent Valuations (MDV) to address these settings. We study mechanism design in this new model, and explore the landscape of what is (im)possible for exact and approximate welfare-maximization. We also analyze the Price of Anarchy for First-Price Auctions in this setting. Our results provide a theoretical foundation for markets where your partner is as important as whether you are allocated.",
+      "url": "https://arxiv.org/abs/2612.06678v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.06678v1",
+      "source": "arxiv",
+      "source_id": "2612.06678v1",
+      "published_date": "2026-12-04",
+      "categories": [
+        "cs.GT"
+      ],
+      "relevance_score": 6.666666666666667,
+      "summary": "Standard models of interdependent values assume that an agent's valuation depends on the private signals of all other agents globally. However, in many modern bilateral markets, interdependence is inherently local: an agent's value depends specifically on the hidden signal of the partner they are...."
+    },
+    {
+      "title": "Strategyproof Mechanisms Without Money for 2-Exchange Systems",
+      "authors": [
+        "Javier Cembrano",
+        "Max Klimm",
+        "Martin Knaack",
+        "Arturo Merino"
+      ],
+      "abstract": "We study a mechanism design problem in which a ground set of items $E$ is distributed among self-interested agents. The existence of an item is private information of the agent owning it. A mechanism takes as input a set of reported items together with their intrinsic weights and returns a feasible set of items. A mechanism is strategyproof if no agent can increase the total weight of their items in the solution by withholding a subset of their items from the mechanism. It is $\u03b1$-approximate if the total weight of items selected is at least a $1/\u03b1$-fraction of the total weight of an optimal solution.   Our main result is a $6.018$-approximate strategyproof mechanism for feasibility constraints defined by a $2$-exchange system. This class of independence systems is defined by a combinatorial exchange condition and includes, for example, $b$-matchings in general graphs, intersections of strongly base-orderable matroids, and unit interval scheduling. This constant-factor approximation generalizes and improves over a logarithmic approximation for matchings. We also obtain a strategyproof mechanism with logarithmic approximation for generalized assignment instances, where items represent compatibilities between jobs and machines. While prior work focused on the special case in which each agent controls a single job, we provide the first logarithmic approximation guarantee for the general setting in which agents may control multiple jobs. We finally provide improved approximation guarantees for matching instances with unit weights, beating the $2$-approximation given by a simple greedy mechanism for any finite number of agents and showing a strict separation between deterministic and randomized mechanisms for the case of two agents.",
+      "url": "https://arxiv.org/abs/2612.01278v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.01278v1",
+      "source": "arxiv",
+      "source_id": "2612.01278v1",
+      "published_date": "2026-12-01",
+      "categories": [
+        "cs.GT",
+        "math.CO"
+      ],
+      "relevance_score": 6.666666666666667,
+      "summary": "We study a mechanism design problem in which a ground set of items $E$ is distributed among self-interested agents. The existence of an item is private information of the agent owning it."
+    },
+    {
+      "title": "Mechanism Design for Public Health Referrals",
+      "authors": [
+        "Tzeh Yuan Neoh",
+        "Davin Choo",
+        "Melissa Dutz",
+        "Yuqi Pan",
+        "Avrim Blum",
+        "\u00c9va Tardos",
+        "Milind Tambe"
+      ],
+      "abstract": "Public-health referral programmes recruit through participants' social networks. Motivated by HIV self-testing, we study how to maximise recruitment when each participant privately knows the distribution of how many contacts they can recruit, while the programme knows only a population prior over these distributions. The programme offers a fixed menu of contracts, each specifying a number of vouchers and a payment rule, and must work within two budgets, one for vouchers and one for rewards. Recruitment-maximising menus can be complex and are strongly NP-hard to compute, and in general no fixed menu guarantees a constant fraction of the recruitment achieved by an oracle that observes participants' distributions. We identify two conditions under which simple mechanisms narrow this gap. When the reward budget is large relative to the voucher budget, a voucher-price mechanism asymptotically matches the oracle. When participants' distributions are log-concave, a completion-bonus mechanism asymptotically achieves a $1-1/e$ fraction of the oracle's recruitment even with equal budgets, and this guarantee is tight. Simulations based on HIV transmission network data illustrate the mechanisms' complementary strengths and show that both can outperform a constant-allocation baseline motivated by common practice.",
+      "url": "https://arxiv.org/abs/2611.39118v1",
+      "pdf_url": "https://arxiv.org/pdf/2611.39118v1",
+      "source": "arxiv",
+      "source_id": "2611.39118v1",
+      "published_date": "2026-11-28",
+      "categories": [
+        "cs.GT"
+      ],
+      "relevance_score": 6.666666666666667,
+      "summary": "Public-health referral programmes recruit through participants' social networks. Motivated by HIV self-testing, we study how to maximise recruitment when each participant privately knows the distribution of how many contacts they can recruit, while the programme knows only a population prior over...."
+    },
+    {
+      "title": "Mapping NGFS Climate Pathways to GICS Sectors: Application to Portfolio Decarbonization",
+      "authors": [
+        "Maxime Jourand",
+        "Adel Medjabri"
+      ],
+      "abstract": "Portfolio climate alignment is limited by the mismatch between asset managers' sector classifications and those of climate scenarios. This article proposes an NGFS-GICS mapping based on the materiality of Scope 1 and 2 GHG emissions rather than on semantic similarity. The mapping feeds a Sectoral Decarbonization Approach that down-scales NGFS trajectories into GICS sector pathways at portfolio level, adjusted for regional exposure. Applied to two illustrative ETF indices, it shows how sectoral composition and regional trajectories shape a portfolio's financed emissions pathway. The framework is transparent, asset-class agnostic and usable for internal exercises such as climate stress tests.",
+      "url": "https://arxiv.org/abs/2611.17942v1",
+      "pdf_url": "https://arxiv.org/pdf/2611.17942v1",
+      "source": "arxiv",
+      "source_id": "2611.17942v1",
+      "published_date": "2026-11-13",
+      "categories": [
+        "q-fin.GN"
+      ],
+      "relevance_score": 6.666666666666667,
+      "summary": "Portfolio climate alignment is limited by the mismatch between asset managers' sector classifications and those of climate scenarios. This article proposes an NGFS-GICS mapping based on the materiality of Scope 1 and 2 GHG emissions rather than on semantic similarity."
+    },
+    {
+      "title": "Multi-Agent AI Architecture for Regulated Insurers: A generic AI framework under Solvency II and the AI Act in Austria and Germany",
+      "authors": [
+        "Walter Kurz"
+      ],
+      "abstract": "This paper proposes a formal multi-agent architecture for implementing enterprise AI in regulated insurance firms, integrating economic theory with institutional design. The framework synthesises three core theoretical perspectives: Arrow's risk pooling theory to formalise risk transformation under uncertainty, Nash equilibrium to model strategic interactions between decision agents, and Principal-Agent theory to address incentive alignment under information asymmetry. The insurer is modelled as a constrained optimisation entity operating under solvency, legal, ESG, and operational boundaries, with specific focus on the regulatory contexts of Austria and Germany. The architecture decomposes the firm into multiple specialised agents, each representing distinct functional domains such as capital management, underwriting, claims processing, compliance, fraud detection, and client interaction. Human-in-the-loop agents are integrated through a tiered access control system, ensuring differentiated data visibility and decision influence based on user roles. An orchestrator agent supervises inter-agent coordination, enforcing regulatory admissibility and institutional coherence under frameworks such as Solvency II, the AI Act, and the Insurance Distribution Directive. Protocol integration is based on asynchronous execution and dual-layer communication infrastructures, specifically the Model Context Protocol (MCP) and Agent-to-Agent (A2A) messaging. This structure enables the systematic design of compliant, auditable multi-agent systems aligned with the institutional logic of financial firms in Austria and Germany.",
+      "url": "https://arxiv.org/abs/2609.27636v2",
+      "pdf_url": "https://arxiv.org/pdf/2609.27636v2",
+      "source": "arxiv",
+      "source_id": "2609.27636v2",
+      "published_date": "2026-09-23",
+      "categories": [
+        "q-fin.GN",
+        "cs.MA",
+        "q-fin.RM"
+      ],
+      "relevance_score": 6.666666666666667,
+      "summary": "This paper proposes a formal multi-agent architecture for implementing enterprise AI in regulated insurance firms, integrating economic theory with institutional design. The framework synthesises three core theoretical perspectives: Arrow's risk pooling theory to formalise risk transformation und...."
+    },
+    {
+      "title": "Functional Architecture of European Electricity Trading Markets: Requirements for AI Supported Trading Systems under Regulatory Constraints",
+      "authors": [
+        "Walter Kurz",
+        "Wojtek Stricker"
+      ],
+      "abstract": "European electricity trading in the EU operates as a constrained multi-layer system in which legal design, exchange microstructure, and network physics are executed jointly across forward, day-ahead, intraday, and balancing horizons. This paper develops a functional architecture for AI-supported trading that is aligned with market-coupling mechanics, cross-zonal transfer constraints, and compliance obligations under REMIT, MiFID II, MiFIR, and EMIR. The contribution is a formal system specification composed of a decision-state vector, residual-exposure accounting, constrained optimization objective, executable-action permission gate, and fail-closed AI control logic with auditable records. The analysis maps major Nominated Electricity Market Operator (NEMO) venues and related exchange operators into an operational venue topology and identifies where cross-border coordination fails in practice: interface-level timing, permission heterogeneity, and balancing-layer coupling. The resulting framework proposes how AI can be deployed as a bounded decision component inside regulated market operation with explicit governance, rather than as an unconstrained prediction layer.",
+      "url": "https://arxiv.org/abs/2609.29108v2",
+      "pdf_url": "https://arxiv.org/pdf/2609.29108v2",
+      "source": "arxiv",
+      "source_id": "2609.29108v2",
+      "published_date": "2026-09-24",
+      "categories": [
+        "cs.AI",
+        "eess.SY",
+        "q-fin.GN",
+        "q-fin.TR"
+      ],
+      "relevance_score": 6.666666666666667,
+      "summary": "European electricity trading in the EU operates as a constrained multi-layer system in which legal design, exchange microstructure, and network physics are executed jointly across forward, day-ahead, intraday, and balancing horizons. This paper develops a functional architecture for AI-supported ...."
+    },
+    {
+      "title": "Open Information: A Defining Perspective on Web Datasets for Carbon Pricing",
+      "authors": [
+        "Sidharth Mallik",
+        "Anastasios Megaritis",
+        "Waymond Rodgers"
+      ],
+      "abstract": "The impact of web datasets on market prices has suggested the development of new sources of information, such as social media and web portals, indicating the possibility of an emergent phenomenon. We propose a defining perspective, termed open information, that adds to the existing types of public and private information. We demonstrate their existence and justify material significance for pricing. In this respect, we present statistical hypotheses to test for a web dataset, GDELT, integrated for carbon pricing, that is represented by EU Allowance spot prices. Tests are designed with VAR and GARCH-X formulations, and return forecasting. The outcomes cannot rule out the material existence of open information. The result is significant for providing a conceptual basis to integrate a vast number of web datasets as alternative data in investment decisions.",
+      "url": "https://arxiv.org/abs/2608.04929v1",
+      "pdf_url": "https://arxiv.org/pdf/2608.04929v1",
+      "source": "arxiv",
+      "source_id": "2608.04929v1",
+      "published_date": "2026-08-05",
+      "categories": [
+        "q-fin.PR",
+        "q-fin.GN",
+        "q-fin.RM"
+      ],
+      "relevance_score": 6.666666666666667,
+      "summary": "The impact of web datasets on market prices has suggested the development of new sources of information, such as social media and web portals, indicating the possibility of an emergent phenomenon. We propose a defining perspective, termed open information, that adds to the existing types of publi...."
+    }
+  ]
+}

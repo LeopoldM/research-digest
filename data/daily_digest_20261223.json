@@ -1,0 +1,226 @@
+{
+  "generated_at": "2026-12-23T11:19:37.558662",
+  "period": "daily",
+  "paper_count": 12,
+  "papers": [
+    {
+      "title": "The Carbon Cost of Computing: AI, Data Externalities, and Climate Policy",
+      "authors": [
+        "Julia M. Schmidt"
+      ],
+      "abstract": "How does AI adoption affect emissions and optimal carbon pricing? We develop a dynamic general-equilibrium model in which AI services are produced using carbon-intensive compute and unpriced, household-generated data. Calibrating the model to the United States, we find that AI raises emissions across all productivity scenarios. At the first best, emissions increase by 6.3-22.9 percent, while the social cost of carbon rises to \\$24-\\$32 per tonne for domestic damages and \\$121-\\$137 for global damages. A government required to introduce a carbon tax while market power and the data externality remain uncorrected faces a trade-off: carbon taxation reduces climate damages but further restricts the productive use of AI. In our baseline calibration, the welfare-maximizing tax is 62 percent below the first-best Pigouvian benchmark. Combining carbon pricing with a subsidy correcting the GenAI markup and a payment for household-generated data generates welfare gains equivalent to \\$152 billion in annual U.S. consumption.",
+      "url": "https://arxiv.org/abs/2612.13560v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.13560v1",
+      "source": "arxiv",
+      "source_id": "2612.13560v1",
+      "published_date": "2026-12-08",
+      "categories": [
+        "econ.GN"
+      ],
+      "relevance_score": 17.77777777777778,
+      "summary": "How does AI adoption affect emissions and optimal carbon pricing? We develop a dynamic general-equilibrium model in which AI services are produced using carbon-intensive compute and unpriced, household-generated data. Calibrating the model to the United States, we find that AI raises emissions ac...."
+    },
+    {
+      "title": "Buyer-Optimal Search and Oligopoly Pricing",
+      "authors": [
+        "Joosung Lee",
+        "Wenhao Li"
+      ],
+      "abstract": "In online marketplaces, consumers search to discover products' prices and match values. A platform that knows consumers' match values can discipline oligopoly pricing by personalizing both the order in which consumers inspect products and the cost of inspecting the next product. By jointly designing the two, the platform can even eliminate market power entirely, driving prices to zero and delivering higher consumer surplus than under full-information Bertrand competition despite product differentiation. We characterize the consumer-optimal search design for any number of firms. An optimal design ranks products in descending order of match value, occasionally reversing the top two. When the second-best product comes first, the search cost equals the difference in match values, so that even the slightest price increase costs the firm the sale. In equilibrium, all consumers stop at their first inspection. In the limit as the number of firms grows, the optimal search design reduces prices by around 60% relative to the Bertrand benchmark.",
+      "url": "https://arxiv.org/abs/2612.31792v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.31792v1",
+      "source": "arxiv",
+      "source_id": "2612.31792v1",
+      "published_date": "2026-12-19",
+      "categories": [
+        "econ.TH"
+      ],
+      "relevance_score": 8.88888888888889,
+      "summary": "In online marketplaces, consumers search to discover products' prices and match values. A platform that knows consumers' match values can discipline oligopoly pricing by personalizing both the order in which consumers inspect products and the cost of inspecting the next product."
+    },
+    {
+      "title": "Mechanism design with a status quo game",
+      "authors": [
+        "Marcin P\u0119ski"
+      ],
+      "abstract": "I study a mechanism design problem in which a rejection of the principal's offer leads to a status quo game whose payoffs depend on the beliefs about the agent's type. The principal evaluates a mechanism by the worst equilibrium of the induced accept--reject game and there is no revelation principle. Nevertheless, I show that often her problem reduces to a maximization over incentive compatible allocations subject to a new individual rationality constraint, which depends on the status quo payoffs at all beliefs. The reduction holds if, for example, the status quo game is played with a delay and the principal can offer its allocations without the delay.",
+      "url": "https://arxiv.org/abs/2612.36886v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.36886v1",
+      "source": "arxiv",
+      "source_id": "2612.36886v1",
+      "published_date": "2026-12-22",
+      "categories": [
+        "econ.TH"
+      ],
+      "relevance_score": 6.666666666666667,
+      "summary": "I study a mechanism design problem in which a rejection of the principal's offer leads to a status quo game whose payoffs depend on the beliefs about the agent's type. The principal evaluates a mechanism by the worst equilibrium of the induced accept--reject game and there is no revelation principle."
+    },
+    {
+      "title": "Data-Driven Multidimensional Screening",
+      "authors": [
+        "Maxwell Rosenthal"
+      ],
+      "abstract": "This paper introduces a data-driven multidimensional screening problem in which the agent has unknown and transient information about his valuations. Allocations have $d\\geq1$ independent components, the agent's utility is linear in his allocation, and the principal's costs are strictly convex but not necessarily additively separable. The principal observes data on the distribution of choices made by a population of decision makers from each of finitely many exogenously specified menus under unknown information structures that may vary across menus. The agent's tastes are representative of the population, his information may differ from theirs, and the principal views any distribution of valuations that rationalizes the data as possible. She evaluates mechanisms according to their worst-case expected payoff against the set of all such type distributions and all information structures for the agent.   In all cases, there exists a robustly optimal vertical mechanism that sells a single bundle in variable quantities. Every optimal mechanism contains this vertical mechanism. We determine the composition of the optimal bundle and the price of each quantity, characterize all optimal mechanisms, and provide necessary and sufficient conditions under which the separate selling mechanism obtained by debundling our vertical mechanism is itself optimal. Finally, we characterize when additional data are strictly valuable to the principal.",
+      "url": "https://arxiv.org/abs/2612.20334v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.20334v1",
+      "source": "arxiv",
+      "source_id": "2612.20334v1",
+      "published_date": "2026-12-13",
+      "categories": [
+        "econ.TH"
+      ],
+      "relevance_score": 6.666666666666667,
+      "summary": "This paper introduces a data-driven multidimensional screening problem in which the agent has unknown and transient information about his valuations. Allocations have $d\\geq1$ independent components, the agent's utility is linear in his allocation, and the principal's costs are strictly convex bu...."
+    },
+    {
+      "title": "Market rules and new-battery prices decide the value of used electric vehicle batteries",
+      "authors": [
+        "My Thi Diem Phan",
+        "Dat Thanh Nguyen",
+        "Tuyen Trung Truong",
+        "Christian Oliver Ewald",
+        "Phuong Hoai Ha"
+      ],
+      "abstract": "European Union rules grant buyers of used electric vehicle batteries access to state-of-health data, but such data matter only if reuse as stationary storage can beat recycling. We compare the revenue that a used pack needs to be worth more than its recovered metals with Norwegian electricity market revenue and new storage pack prices in 2025. Counting only battery costs and a conservative second life, a lithium iron phosphate (LFP) pack at a state of health of 0.80 needs 28.4 euros per kWh of usable capacity and year. Day-ahead arbitrage falls short in every bidding zone, while frequency containment reserve for normal operation earns the required revenue for the healthier packs, 21% of LFP packs when their state of health is known. Reserve rules that limit the capacity a battery can sell move this share more than the metal recovery targets. Against new stationary packs, reuse beats recycling only for LFP packs above a state of health of 0.90. With a conservative second life, a state-of-health test therefore has value only with reserve revenue and without this competition. These results use upper-bound arbitrage revenue and reserve assumptions that favour reuse, and rest on 21 end-of-life packs of one vehicle model. Battery data improve the choice only where market rules and new-battery prices leave reuse near break-even, so data access, reserve market rules and support for reuse should be considered together. An interactive app lets readers test their own settings (https://battery-routing.streamlit.app).",
+      "url": "https://arxiv.org/abs/2612.30327v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.30327v1",
+      "source": "arxiv",
+      "source_id": "2612.30327v1",
+      "published_date": "2026-12-18",
+      "categories": [
+        "econ.GN"
+      ],
+      "relevance_score": 6.666666666666667,
+      "summary": "European Union rules grant buyers of used electric vehicle batteries access to state-of-health data, but such data matter only if reuse as stationary storage can beat recycling. We compare the revenue that a used pack needs to be worth more than its recovered metals with Norwegian electricity mar...."
+    },
+    {
+      "title": "Resource Adequacy with Renewables and Storage -- Part IV: Storage Fleets, Coupled Reservoirs, and Fuel Security",
+      "authors": [
+        "Philip Q. Hanser"
+      ],
+      "abstract": "This paper extends the single-reservoir analysis of Parts I to III of this study to storage fleets and coupled reservoirs. Those Parts decompose expected energy not served exactly into a power-limited term and an energy-limited boundary term, and price storage power and storage energy separately. The joint state of charge of a storage fleet is a reflected process in a box, the product of the units' ranges, with one boundary term for each unit's empty face. On 76 years of Spanish weather, a fleet behaves as a single reservoir with its total power and energy only when dispatch levels the units' remaining hours and the fleet's sustained-power envelope matches that of the single reservoir. Single-reservoir prices overstate the class ratings of added units by 21% to 77%. Reservoirs coupled across years or through the weather need more energy than single-reservoir conventions assume. In a low-thermal system with hydrogen-like storage, the convention of starting each year full understates the energy needed by 27%. In New England with electrified heating, a fuel inventory drained by the same cold spells as the battery multiplies the added firm capacity needed by up to 10, and roughly doubles the inventory needed to remove the shortfall, compared with a fuel limit independent of the weather.",
+      "url": "https://arxiv.org/abs/2612.01859v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.01859v1",
+      "source": "arxiv",
+      "source_id": "2612.01859v1",
+      "published_date": "2026-12-01",
+      "categories": [
+        "eess.SY",
+        "econ.GN"
+      ],
+      "relevance_score": 6.666666666666667,
+      "summary": "This paper extends the single-reservoir analysis of Parts I to III of this study to storage fleets and coupled reservoirs. Those Parts decompose expected energy not served exactly into a power-limited term and an energy-limited boundary term, and price storage power and storage energy separately."
+    },
+    {
+      "title": "Resource Adequacy with Renewables and Storage -- Part III: Long Renewable Droughts and a Two-Part Capacity Credit for Storage",
+      "authors": [
+        "Philip Q. Hanser"
+      ],
+      "abstract": "This paper extends the Spanish record used in Part II of this study from 4 years to the 76 years from 1950 to 2025. Parts I and II show that, with storage, expected energy not served splits exactly into a power-limited term, which the classical capacity-outage convolution computes, and an energy-limited boundary term, which it cannot compute. The boundary term equals the sum of the amounts by which drawdown episodes exceed the energy rating. On the long record, the term persists up to about 40 hours of storage, against 12 hours on the 4-year record, because multi-day droughts form a slow phase with a slightly heavy tail. Simulation stratified by weather drawdown reduces the simulated years needed by a factor of 3 to 40. The decomposition also gives separate marginal values for storage power and storage energy. In a system held to 0.1 day per year, energy carries the value of short-duration storage, and power the value of long-duration storage. A credit matched on a count of days shifts value from energy to power. Round-trip losses lower the power credit but not the energy credit. The split between the two credits follows the season of the remaining risk, which electrified heating moves to winter in New England.",
+      "url": "https://arxiv.org/abs/2612.01840v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.01840v1",
+      "source": "arxiv",
+      "source_id": "2612.01840v1",
+      "published_date": "2026-12-01",
+      "categories": [
+        "eess.SY",
+        "econ.GN"
+      ],
+      "relevance_score": 6.666666666666667,
+      "summary": "This paper extends the Spanish record used in Part II of this study from 4 years to the 76 years from 1950 to 2025. Parts I and II show that, with storage, expected energy not served splits exactly into a power-limited term, which the classical capacity-outage convolution computes, and an energy-...."
+    },
+    {
+      "title": "Optimal Ex-Post Monotone Allocation in Adversarial Multi-Armed Bandits",
+      "authors": [
+        "Haichen Hu",
+        "David Simchi-Levi"
+      ],
+      "abstract": "We study adversarial multi-armed bandits with an ex-post monotonicity constraint motivated by truthful mechanism design in online advertising. Each arm is associated with a fixed bid, and the learner seeks to maximize its cumulative bid-weighted reward subject to the constraint that increasing an arm's bid cannot decrease its expected cumulative raw reward for any fixed reward realization and other bids. We propose MonoFTRL, a Follow-the-Regularized-Leader-based algorithm that combines a novel randomized importance-weighted reward estimator with a modified Tsallis regularizer. The estimator allows us to characterize how changes in an arm's bid affect subsequent allocation decisions, while the modified regularizer controls the sensitivity of arm selection probabilities to changes in the estimated rewards. For any number of arms $k\\geq 2$ and time horizon $T\\geq 1$, MonoFTRL achieves a worst-case regret of $O(\\sqrt{kT\\log(2k)})$ while satisfying ex-post monotonicity over every prefix of the horizon. Our regret bound is optimal in $T$ and minimax optimal up to a factor of $\\sqrt{\\log(2k)}$, thereby resolving the open problem posed by Slivkins (2011) for adversarial rewards.",
+      "url": "https://arxiv.org/abs/2612.32604v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.32604v1",
+      "source": "arxiv",
+      "source_id": "2612.32604v1",
+      "published_date": "2026-12-19",
+      "categories": [
+        "cs.GT",
+        "cs.LG",
+        "math.ST"
+      ],
+      "relevance_score": 6.666666666666667,
+      "summary": "We study adversarial multi-armed bandits with an ex-post monotonicity constraint motivated by truthful mechanism design in online advertising. Each arm is associated with a fixed bid, and the learner seeks to maximize its cumulative bid-weighted reward subject to the constraint that increasing an...."
+    },
+    {
+      "title": "Mapping NGFS Climate Pathways to GICS Sectors: Application to Portfolio Decarbonization",
+      "authors": [
+        "Maxime Jourand",
+        "Adel Medjabri"
+      ],
+      "abstract": "Portfolio climate alignment is limited by the mismatch between asset managers' sector classifications and those of climate scenarios. This article proposes an NGFS-GICS mapping based on the materiality of Scope 1 and 2 GHG emissions rather than on semantic similarity. The mapping feeds a Sectoral Decarbonization Approach that down-scales NGFS trajectories into GICS sector pathways at portfolio level, adjusted for regional exposure. Applied to two illustrative ETF indices, it shows how sectoral composition and regional trajectories shape a portfolio's financed emissions pathway. The framework is transparent, asset-class agnostic and usable for internal exercises such as climate stress tests.",
+      "url": "https://arxiv.org/abs/2611.17942v1",
+      "pdf_url": "https://arxiv.org/pdf/2611.17942v1",
+      "source": "arxiv",
+      "source_id": "2611.17942v1",
+      "published_date": "2026-11-13",
+      "categories": [
+        "q-fin.GN"
+      ],
+      "relevance_score": 6.666666666666667,
+      "summary": "Portfolio climate alignment is limited by the mismatch between asset managers' sector classifications and those of climate scenarios. This article proposes an NGFS-GICS mapping based on the materiality of Scope 1 and 2 GHG emissions rather than on semantic similarity."
+    },
+    {
+      "title": "Functional Architecture of European Electricity Trading Markets: Requirements for AI Supported Trading Systems under Regulatory Constraints",
+      "authors": [
+        "Walter Kurz",
+        "Wojtek Stricker"
+      ],
+      "abstract": "European electricity trading in the EU operates as a constrained multi-layer system in which legal design, exchange microstructure, and network physics are executed jointly across forward, day-ahead, intraday, and balancing horizons. This paper develops a functional architecture for AI-supported trading that is aligned with market-coupling mechanics, cross-zonal transfer constraints, and compliance obligations under REMIT, MiFID II, MiFIR, and EMIR. The contribution is a formal system specification composed of a decision-state vector, residual-exposure accounting, constrained optimization objective, executable-action permission gate, and fail-closed AI control logic with auditable records. The analysis maps major Nominated Electricity Market Operator (NEMO) venues and related exchange operators into an operational venue topology and identifies where cross-border coordination fails in practice: interface-level timing, permission heterogeneity, and balancing-layer coupling. The resulting framework proposes how AI can be deployed as a bounded decision component inside regulated market operation with explicit governance, rather than as an unconstrained prediction layer.",
+      "url": "https://arxiv.org/abs/2609.29108v2",
+      "pdf_url": "https://arxiv.org/pdf/2609.29108v2",
+      "source": "arxiv",
+      "source_id": "2609.29108v2",
+      "published_date": "2026-09-24",
+      "categories": [
+        "cs.AI",
+        "eess.SY",
+        "q-fin.GN",
+        "q-fin.TR"
+      ],
+      "relevance_score": 6.666666666666667,
+      "summary": "European electricity trading in the EU operates as a constrained multi-layer system in which legal design, exchange microstructure, and network physics are executed jointly across forward, day-ahead, intraday, and balancing horizons. This paper develops a functional architecture for AI-supported ...."
+    },
+    {
+      "title": "Multi-Agent AI Architecture for Regulated Insurers: A generic AI framework under Solvency II and the AI Act in Austria and Germany",
+      "authors": [
+        "Walter Kurz"
+      ],
+      "abstract": "This paper proposes a formal multi-agent architecture for implementing enterprise AI in regulated insurance firms, integrating economic theory with institutional design. The framework synthesises three core theoretical perspectives: Arrow's risk pooling theory to formalise risk transformation under uncertainty, Nash equilibrium to model strategic interactions between decision agents, and Principal-Agent theory to address incentive alignment under information asymmetry. The insurer is modelled as a constrained optimisation entity operating under solvency, legal, ESG, and operational boundaries, with specific focus on the regulatory contexts of Austria and Germany. The architecture decomposes the firm into multiple specialised agents, each representing distinct functional domains such as capital management, underwriting, claims processing, compliance, fraud detection, and client interaction. Human-in-the-loop agents are integrated through a tiered access control system, ensuring differentiated data visibility and decision influence based on user roles. An orchestrator agent supervises inter-agent coordination, enforcing regulatory admissibility and institutional coherence under frameworks such as Solvency II, the AI Act, and the Insurance Distribution Directive. Protocol integration is based on asynchronous execution and dual-layer communication infrastructures, specifically the Model Context Protocol (MCP) and Agent-to-Agent (A2A) messaging. This structure enables the systematic design of compliant, auditable multi-agent systems aligned with the institutional logic of financial firms in Austria and Germany.",
+      "url": "https://arxiv.org/abs/2609.27636v2",
+      "pdf_url": "https://arxiv.org/pdf/2609.27636v2",
+      "source": "arxiv",
+      "source_id": "2609.27636v2",
+      "published_date": "2026-09-23",
+      "categories": [
+        "q-fin.GN",
+        "cs.MA",
+        "q-fin.RM"
+      ],
+      "relevance_score": 6.666666666666667,
+      "summary": "This paper proposes a formal multi-agent architecture for implementing enterprise AI in regulated insurance firms, integrating economic theory with institutional design. The framework synthesises three core theoretical perspectives: Arrow's risk pooling theory to formalise risk transformation und...."
+    },
+    {
+      "title": "A Theory of Complexity Aversion -- by Xavier Gabaix",
+      "authors": [],
+      "abstract": "This paper proposes a tractable model of \u00e2\u0080\u009ccomplexity aversion.\u00e2\u0080\u009d The key ingredient is first-order complexity aversion: when people know they are making a mistake because the situation is complex, they experience dread\u00e2\u0080\u0094a utility loss proportional to the expected size of the error in their action. This adds a new complexity-aversion term to the traditional utility function, governed by a single parameter that appears to be portable across contexts. This simple enrichment has a range of implications, which I illustrate: (i) Whereas the traditional model predicts that contracts should be indexed to aggregate factors (e.g., inflation), with sufficient complexity aversion contracts become non-indexed. (ii) If complexity aversion is high enough, the price of a good will be constant over time\u00e2\u0080\u0094even when marginal cost varies\u00e2\u0080\u0094to avoid burdening consumers with a complex pricing system. (iii) Traditional economics often recommends tax systems far more complex than what we observe. With complexity aversion, the optimal tax system is simpler\u00e2\u0080\u0094e.g. has uniform taxes or a few tax brackets. (iv) Complexity leads to no, or very delayed, decisions, and choice overload. Models based only on information costs yield a muted but nonzero response to incentives; in contrast, when it is large enough, first-order complexity aversion generates no response at all, \u00e2\u0080\u009cfull simplicity\u00e2\u0080\u009d. Finally, I discuss how this model of complexity aversion can underpin a useful \u00e2\u0080\u009cbehavioral mechanism design,\u00e2\u0080\u009d leading to more realistic\u00e2\u0080\u0094and simpler\u00e2\u0080\u0094mechanisms.",
+      "url": "https://www.nber.org/papers/w36160#fromrss",
+      "pdf_url": "https://www.nber.org/system/files/working_papers/w36160#fromrss.pdf",
+      "source": "nber",
+      "source_id": "w36160",
+      "published_date": "",
+      "categories": [
+        "NBER Working Paper"
+      ],
+      "relevance_score": 6.666666666666667,
+      "summary": "This paper proposes a tractable model of \u00e2\u0080\u009ccomplexity aversion.\u00e2\u0080\u009d The key ingredient is first-order complexity aversion: when people know they are making a mistake because the situation is complex, they experience dread\u00e2\u0080\u0094a utility loss proportional to the expected size of the error in their ac...."
+    }
+  ]
+}

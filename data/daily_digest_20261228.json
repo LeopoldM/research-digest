@@ -1,0 +1,235 @@
+{
+  "generated_at": "2026-12-28T12:55:56.340802",
+  "period": "daily",
+  "paper_count": 12,
+  "papers": [
+    {
+      "title": "The Carbon Cost of Computing: AI, Data Externalities, and Climate Policy",
+      "authors": [
+        "Julia M. Schmidt"
+      ],
+      "abstract": "How does AI adoption affect emissions and optimal carbon pricing? We develop a dynamic general-equilibrium model in which AI services are produced using carbon-intensive compute and unpriced, household-generated data. Calibrating the model to the United States, we find that AI raises emissions across all productivity scenarios. At the first best, emissions increase by 6.3-22.9 percent, while the social cost of carbon rises to \\$24-\\$32 per tonne for domestic damages and \\$121-\\$137 for global damages. A government required to introduce a carbon tax while market power and the data externality remain uncorrected faces a trade-off: carbon taxation reduces climate damages but further restricts the productive use of AI. In our baseline calibration, the welfare-maximizing tax is 62 percent below the first-best Pigouvian benchmark. Combining carbon pricing with a subsidy correcting the GenAI markup and a payment for household-generated data generates welfare gains equivalent to \\$152 billion in annual U.S. consumption.",
+      "url": "https://arxiv.org/abs/2612.13560v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.13560v1",
+      "source": "arxiv",
+      "source_id": "2612.13560v1",
+      "published_date": "2026-12-08",
+      "categories": [
+        "econ.GN"
+      ],
+      "relevance_score": 17.77777777777778,
+      "summary": "How does AI adoption affect emissions and optimal carbon pricing? We develop a dynamic general-equilibrium model in which AI services are produced using carbon-intensive compute and unpriced, household-generated data. Calibrating the model to the United States, we find that AI raises emissions ac...."
+    },
+    {
+      "title": "Buyer-Optimal Search and Oligopoly Pricing",
+      "authors": [
+        "Joosung Lee",
+        "Wenhao Li"
+      ],
+      "abstract": "In online marketplaces, consumers search to discover products' prices and match values. A platform that knows consumers' match values can discipline oligopoly pricing by personalizing both the order in which consumers inspect products and the cost of inspecting the next product. By jointly designing the two, the platform can even eliminate market power entirely, driving prices to zero and delivering higher consumer surplus than under full-information Bertrand competition despite product differentiation. We characterize the consumer-optimal search design for any number of firms. An optimal design ranks products in descending order of match value, occasionally reversing the top two. When the second-best product comes first, the search cost equals the difference in match values, so that even the slightest price increase costs the firm the sale. In equilibrium, all consumers stop at their first inspection. In the limit as the number of firms grows, the optimal search design reduces prices by around 60% relative to the Bertrand benchmark.",
+      "url": "https://arxiv.org/abs/2612.31792v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.31792v1",
+      "source": "arxiv",
+      "source_id": "2612.31792v1",
+      "published_date": "2026-12-19",
+      "categories": [
+        "econ.TH"
+      ],
+      "relevance_score": 8.88888888888889,
+      "summary": "In online marketplaces, consumers search to discover products' prices and match values. A platform that knows consumers' match values can discipline oligopoly pricing by personalizing both the order in which consumers inspect products and the cost of inspecting the next product."
+    },
+    {
+      "title": "Mechanism Design Beyond Expected Utility: Dynamic (In)Consistency and Full Surplus Extraction",
+      "authors": [
+        "David S. Ahn",
+        "Mengxi Zhang",
+        "Mu Zhang"
+      ],
+      "abstract": "We study mechanism design for selling an indivisible object to a buyer with non-expected-utility preferences under objective risk. The buyer's risk preference exhibits constant risk aversion, while his information preference is largely unrestricted. We develop a novel revelation principle for sophisticated non-expected-utility agents and establish Myersonian-style links between the buyer's information rent and the allocation rule. We then show that, with unrestricted dynamic mechanisms, the seller can approximately implement any allocation probability rule, including non-monotone ones, and any division of the associated surplus, including full surplus extraction. Full surplus extraction is robust to broader classes of non-expected-utility preferences and to private information about risk and information preferences. By contrast, restrictions on the number of stages or the branching structure of allocation lotteries can substantially limit surplus extraction.",
+      "url": "https://arxiv.org/abs/2612.38125v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.38125v1",
+      "source": "arxiv",
+      "source_id": "2612.38125v1",
+      "published_date": "2026-12-23",
+      "categories": [
+        "econ.TH"
+      ],
+      "relevance_score": 6.666666666666667,
+      "summary": "We study mechanism design for selling an indivisible object to a buyer with non-expected-utility preferences under objective risk. The buyer's risk preference exhibits constant risk aversion, while his information preference is largely unrestricted."
+    },
+    {
+      "title": "Mechanism design with a status quo game",
+      "authors": [
+        "Marcin P\u0119ski"
+      ],
+      "abstract": "I study a mechanism design problem in which a rejection of the principal's offer leads to a status quo game whose payoffs depend on the beliefs about the agent's type. The principal evaluates a mechanism by the worst equilibrium of the induced accept--reject game and there is no revelation principle. Nevertheless, I show that often her problem reduces to a maximization over incentive compatible allocations subject to a new individual rationality constraint, which depends on the status quo payoffs at all beliefs. The reduction holds if, for example, the status quo game is played with a delay and the principal can offer its allocations without the delay.",
+      "url": "https://arxiv.org/abs/2612.36886v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.36886v1",
+      "source": "arxiv",
+      "source_id": "2612.36886v1",
+      "published_date": "2026-12-22",
+      "categories": [
+        "econ.TH"
+      ],
+      "relevance_score": 6.666666666666667,
+      "summary": "I study a mechanism design problem in which a rejection of the principal's offer leads to a status quo game whose payoffs depend on the beliefs about the agent's type. The principal evaluates a mechanism by the worst equilibrium of the induced accept--reject game and there is no revelation principle."
+    },
+    {
+      "title": "Zero-sum or free lunch? Framing the green transition in Brazil",
+      "authors": [
+        "Adam Aboobaker",
+        "Lilian N. Rolim",
+        "Gilberto T. Lima",
+        "Marwil J. Davila-Fernandez"
+      ],
+      "abstract": "How climate policies are communicated matters for public support. Communicators can frame the transition as a `free lunch' of shared benefits or as `zero-sum', with winners and losers. We test which works better in a pre-registered experiment using face-to-face street interviews during COP30 in Brazil. We randomly and evenly assigned 840 adults in S\u00e3o Paulo City, where climate acceptance is known to be high, to either a framing video or a no-video control. Contrary to our hypothesis, the frames did not differ on indices of concern, burden sharing, willingness to adjust, or climate voting. However, versus the free-lunch frame, the zero-sum message reduced the share believing firms are doing something on climate change by 16--19 percentage points, robust to multiple-testing correction. Among well-informed respondents, it also reduced willingness to adjust behaviour relative to the control. Free-lunch messages may breed complacency about corporate action; zero-sum framing may demobilise the informed.",
+      "url": "https://arxiv.org/abs/2612.38066v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.38066v1",
+      "source": "arxiv",
+      "source_id": "2612.38066v1",
+      "published_date": "2026-12-22",
+      "categories": [
+        "econ.GN"
+      ],
+      "relevance_score": 6.666666666666667,
+      "summary": "How climate policies are communicated matters for public support. Communicators can frame the transition as a `free lunch' of shared benefits or as `zero-sum', with winners and losers."
+    },
+    {
+      "title": "Market rules and new-battery prices decide the value of used electric vehicle batteries",
+      "authors": [
+        "My Thi Diem Phan",
+        "Dat Thanh Nguyen",
+        "Tuyen Trung Truong",
+        "Christian Oliver Ewald",
+        "Phuong Hoai Ha"
+      ],
+      "abstract": "European Union rules grant buyers of used electric vehicle batteries access to state-of-health data, but such data matter only if reuse as stationary storage can beat recycling. We compare the revenue that a used pack needs to be worth more than its recovered metals with Norwegian electricity market revenue and new storage pack prices in 2025. Counting only battery costs and a conservative second life, a lithium iron phosphate (LFP) pack at a state of health of 0.80 needs 28.4 euros per kWh of usable capacity and year. Day-ahead arbitrage falls short in every bidding zone, while frequency containment reserve for normal operation earns the required revenue for the healthier packs, 21% of LFP packs when their state of health is known. Reserve rules that limit the capacity a battery can sell move this share more than the metal recovery targets. Against new stationary packs, reuse beats recycling only for LFP packs above a state of health of 0.90. With a conservative second life, a state-of-health test therefore has value only with reserve revenue and without this competition. These results use upper-bound arbitrage revenue and reserve assumptions that favour reuse, and rest on 21 end-of-life packs of one vehicle model. Battery data improve the choice only where market rules and new-battery prices leave reuse near break-even, so data access, reserve market rules and support for reuse should be considered together. An interactive app lets readers test their own settings (https://battery-routing.streamlit.app).",
+      "url": "https://arxiv.org/abs/2612.30327v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.30327v1",
+      "source": "arxiv",
+      "source_id": "2612.30327v1",
+      "published_date": "2026-12-18",
+      "categories": [
+        "econ.GN"
+      ],
+      "relevance_score": 6.666666666666667,
+      "summary": "European Union rules grant buyers of used electric vehicle batteries access to state-of-health data, but such data matter only if reuse as stationary storage can beat recycling. We compare the revenue that a used pack needs to be worth more than its recovered metals with Norwegian electricity mar...."
+    },
+    {
+      "title": "Uniform-Price Mechanism Design for AMMs with Optimal Volume Guarantees",
+      "authors": [
+        "Jing Chen",
+        "Zhike Peng"
+      ],
+      "abstract": "A uniform-price batch auction can match buyers and sellers directly and clear the remaining imbalance against an automated market maker (AMM). We study how much feasible volume the auction must forgo to limit price manipulation and discourage quantity withholding. The pool's reserve product must not decrease after clearing. Users have private unit values or costs and private target quantities. Trading volume is the sum of users' executed quantities. Let $V^*$ denote the maximum feasible volume on submitted orders. We construct a randomized uniform-price mechanism using consensus and certification. It computes prices from orders outside each potential trade and retains a trade only when its price is certified to agree with the uniform clearing price. The mechanism is feasible and satisfies ex-post individual rationality under truthful reporting and ex-post weak quantity incentive compatibility (WQIC) for every realization of its random seed. Under WQIC, at any fixed quantity report, misreporting one's limit price cannot beat the better of truthful limit-price reporting and zero utility; with a truthful unit value or cost, understating quantity cannot help. The mechanism's expected volume loss is $V^*-\\mathbb{E} V=O(\\sqrt{\\bar q V^*}+\\bar q)$, where $V$ is its executed volume and $\\bar q$ is the public upper bound on users' quantities. We prove a matching lower bound: every uniform-price mechanism with these per-seed incentive and feasibility guarantees incurs expected loss $\u03a9(\\sqrt{\\bar q V^*})$ on worst-case profiles chosen independently of the random seed as $V^*/\\bar q$ grows. Thus our mechanism achieves the optimal worst-case order of volume loss in large markets. Reusing market data across price calculations yields the same guarantees in $O(N\\log(N+1))$ exact arithmetic operations and comparisons for $N$ users.",
+      "url": "https://arxiv.org/abs/2612.39522v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.39522v1",
+      "source": "arxiv",
+      "source_id": "2612.39522v1",
+      "published_date": "2026-12-23",
+      "categories": [
+        "cs.GT"
+      ],
+      "relevance_score": 6.666666666666667,
+      "summary": "A uniform-price batch auction can match buyers and sellers directly and clear the remaining imbalance against an automated market maker (AMM). We study how much feasible volume the auction must forgo to limit price manipulation and discourage quantity withholding."
+    },
+    {
+      "title": "Optimal Ex-Post Monotone Allocation in Adversarial Multi-Armed Bandits",
+      "authors": [
+        "Haichen Hu",
+        "David Simchi-Levi"
+      ],
+      "abstract": "We study adversarial multi-armed bandits with an ex-post monotonicity constraint motivated by truthful mechanism design in online advertising. Each arm is associated with a fixed bid, and the learner seeks to maximize its cumulative bid-weighted reward subject to the constraint that increasing an arm's bid cannot decrease its expected cumulative raw reward for any fixed reward realization and other bids. We propose MonoFTRL, a Follow-the-Regularized-Leader-based algorithm that combines a novel randomized importance-weighted reward estimator with a modified Tsallis regularizer. The estimator allows us to characterize how changes in an arm's bid affect subsequent allocation decisions, while the modified regularizer controls the sensitivity of arm selection probabilities to changes in the estimated rewards. For any number of arms $k\\geq 2$ and time horizon $T\\geq 1$, MonoFTRL achieves a worst-case regret of $O(\\sqrt{kT\\log(2k)})$ while satisfying ex-post monotonicity over every prefix of the horizon. Our regret bound is optimal in $T$ and minimax optimal up to a factor of $\\sqrt{\\log(2k)}$, thereby resolving the open problem posed by Slivkins (2011) for adversarial rewards.",
+      "url": "https://arxiv.org/abs/2612.32604v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.32604v1",
+      "source": "arxiv",
+      "source_id": "2612.32604v1",
+      "published_date": "2026-12-19",
+      "categories": [
+        "cs.GT",
+        "cs.LG",
+        "math.ST"
+      ],
+      "relevance_score": 6.666666666666667,
+      "summary": "We study adversarial multi-armed bandits with an ex-post monotonicity constraint motivated by truthful mechanism design in online advertising. Each arm is associated with a fixed bid, and the learner seeks to maximize its cumulative bid-weighted reward subject to the constraint that increasing an...."
+    },
+    {
+      "title": "AI and the Erosion of Self-Selection as a Social Norm in Science",
+      "authors": [
+        "Yuhui Fang",
+        "Toby Handfield",
+        "Julian Garcia"
+      ],
+      "abstract": "How technology affects a community depends on the social norms it inherits, and these in turn affect what technology can do. In science, a critical social norm is author self-selection: the shared restraint by which authors withhold work that does not merit review, keeping submission volume tied to genuine effort. AI is, above all, a generative technology: it generates candidate work faster than peer review can assess it. In the context of this asymmetry, self-selection is key to a healthy peer-review ecosystem. We use an agent-based model, analysed with evolutionary game theory, to ask whether authors keep self-selecting as generation cheapens while review stays limited and imperfect, and whether directing AI at review can hold the norm in place. We find that self-selection holds only while the level of AI use in manuscript production stays below a threshold, past which submitting bad papers has a positive expected payoff and the norm gives way to indiscriminate submission. The loss shows hysteresis: we prove that indiscriminate submission, once reached, stays stable well below the threshold that triggered it, so self-selection returns only if AI in manuscript production falls far below that threshold. Directing AI at review to close the generation-verification gap does little to undo the loss: we prove that added review capacity raises the threshold only up to a cap, because capacity does not supply the accuracy that decides whether bad papers are published. In an illustrative comparison, neither added review throughput alone nor maximal review accuracy alone preserves the norm across the modelled range; preservation requires both, with accuracy correcting most of AI's loss. Technology and the norms it inherits shape each other, and so should be designed together: AI that outruns the institutions sustaining scientific trust can erode them beyond what more AI can repair.",
+      "url": "https://arxiv.org/abs/2612.38415v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.38415v1",
+      "source": "arxiv",
+      "source_id": "2612.38415v1",
+      "published_date": "2026-12-23",
+      "categories": [
+        "cs.GT",
+        "cs.DL"
+      ],
+      "relevance_score": 6.666666666666667,
+      "summary": "How technology affects a community depends on the social norms it inherits, and these in turn affect what technology can do. In science, a critical social norm is author self-selection: the shared restraint by which authors withhold work that does not merit review, keeping submission volume tied ...."
+    },
+    {
+      "title": "Mapping NGFS Climate Pathways to GICS Sectors: Application to Portfolio Decarbonization",
+      "authors": [
+        "Maxime Jourand",
+        "Adel Medjabri"
+      ],
+      "abstract": "Portfolio climate alignment is limited by the mismatch between asset managers' sector classifications and those of climate scenarios. This article proposes an NGFS-GICS mapping based on the materiality of Scope 1 and 2 GHG emissions rather than on semantic similarity. The mapping feeds a Sectoral Decarbonization Approach that down-scales NGFS trajectories into GICS sector pathways at portfolio level, adjusted for regional exposure. Applied to two illustrative ETF indices, it shows how sectoral composition and regional trajectories shape a portfolio's financed emissions pathway. The framework is transparent, asset-class agnostic and usable for internal exercises such as climate stress tests.",
+      "url": "https://arxiv.org/abs/2611.17942v1",
+      "pdf_url": "https://arxiv.org/pdf/2611.17942v1",
+      "source": "arxiv",
+      "source_id": "2611.17942v1",
+      "published_date": "2026-11-13",
+      "categories": [
+        "q-fin.GN"
+      ],
+      "relevance_score": 6.666666666666667,
+      "summary": "Portfolio climate alignment is limited by the mismatch between asset managers' sector classifications and those of climate scenarios. This article proposes an NGFS-GICS mapping based on the materiality of Scope 1 and 2 GHG emissions rather than on semantic similarity."
+    },
+    {
+      "title": "Functional Architecture of European Electricity Trading Markets: Requirements for AI Supported Trading Systems under Regulatory Constraints",
+      "authors": [
+        "Walter Kurz",
+        "Wojtek Stricker"
+      ],
+      "abstract": "European electricity trading in the EU operates as a constrained multi-layer system in which legal design, exchange microstructure, and network physics are executed jointly across forward, day-ahead, intraday, and balancing horizons. This paper develops a functional architecture for AI-supported trading that is aligned with market-coupling mechanics, cross-zonal transfer constraints, and compliance obligations under REMIT, MiFID II, MiFIR, and EMIR. The contribution is a formal system specification composed of a decision-state vector, residual-exposure accounting, constrained optimization objective, executable-action permission gate, and fail-closed AI control logic with auditable records. The analysis maps major Nominated Electricity Market Operator (NEMO) venues and related exchange operators into an operational venue topology and identifies where cross-border coordination fails in practice: interface-level timing, permission heterogeneity, and balancing-layer coupling. The resulting framework proposes how AI can be deployed as a bounded decision component inside regulated market operation with explicit governance, rather than as an unconstrained prediction layer.",
+      "url": "https://arxiv.org/abs/2609.29108v2",
+      "pdf_url": "https://arxiv.org/pdf/2609.29108v2",
+      "source": "arxiv",
+      "source_id": "2609.29108v2",
+      "published_date": "2026-09-24",
+      "categories": [
+        "cs.AI",
+        "eess.SY",
+        "q-fin.GN",
+        "q-fin.TR"
+      ],
+      "relevance_score": 6.666666666666667,
+      "summary": "European electricity trading in the EU operates as a constrained multi-layer system in which legal design, exchange microstructure, and network physics are executed jointly across forward, day-ahead, intraday, and balancing horizons. This paper develops a functional architecture for AI-supported ...."
+    },
+    {
+      "title": "Multi-Agent AI Architecture for Regulated Insurers: A generic AI framework under Solvency II and the AI Act in Austria and Germany",
+      "authors": [
+        "Walter Kurz"
+      ],
+      "abstract": "This paper proposes a formal multi-agent architecture for implementing enterprise AI in regulated insurance firms, integrating economic theory with institutional design. The framework synthesises three core theoretical perspectives: Arrow's risk pooling theory to formalise risk transformation under uncertainty, Nash equilibrium to model strategic interactions between decision agents, and Principal-Agent theory to address incentive alignment under information asymmetry. The insurer is modelled as a constrained optimisation entity operating under solvency, legal, ESG, and operational boundaries, with specific focus on the regulatory contexts of Austria and Germany. The architecture decomposes the firm into multiple specialised agents, each representing distinct functional domains such as capital management, underwriting, claims processing, compliance, fraud detection, and client interaction. Human-in-the-loop agents are integrated through a tiered access control system, ensuring differentiated data visibility and decision influence based on user roles. An orchestrator agent supervises inter-agent coordination, enforcing regulatory admissibility and institutional coherence under frameworks such as Solvency II, the AI Act, and the Insurance Distribution Directive. Protocol integration is based on asynchronous execution and dual-layer communication infrastructures, specifically the Model Context Protocol (MCP) and Agent-to-Agent (A2A) messaging. This structure enables the systematic design of compliant, auditable multi-agent systems aligned with the institutional logic of financial firms in Austria and Germany.",
+      "url": "https://arxiv.org/abs/2609.27636v2",
+      "pdf_url": "https://arxiv.org/pdf/2609.27636v2",
+      "source": "arxiv",
+      "source_id": "2609.27636v2",
+      "published_date": "2026-09-23",
+      "categories": [
+        "q-fin.GN",
+        "cs.MA",
+        "q-fin.RM"
+      ],
+      "relevance_score": 6.666666666666667,
+      "summary": "This paper proposes a formal multi-agent architecture for implementing enterprise AI in regulated insurance firms, integrating economic theory with institutional design. The framework synthesises three core theoretical perspectives: Arrow's risk pooling theory to formalise risk transformation und...."
+    }
+  ]
+}
